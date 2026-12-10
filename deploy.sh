@@ -86,9 +86,13 @@ if [ -d "$SITE_DIR/repo/mcp-server" ]; then
         echo "[$(date)] data.json regenerated" >> $LOG
     fi
 
-    docker build -t lanos-mcp-server:latest . >> $LOG 2>&1
-    cd /data/websites && docker compose up -d --force-recreate lanos-mcp >> $LOG 2>&1
-    echo "[$(date)] MCP server restarted" >> $LOG
+    # Served by k3s since 2026-12-10 (OnFire bead onfiremobile-6xh373.8, onfire-apps/lanos-mcp-server): build
+    # the image as before, then app-image-deploy pushes it as :<ts> + :live and restarts the pod. Rollback on
+    # websites: app-image-deploy --rollback lanos-mcp-server <tag>  (--tags lists them).
+    docker build -t lanos-mcp-server:latest . >> $LOG 2>&1 \
+        && /usr/local/sbin/app-image-deploy lanos-mcp-server /data/websites lanos-mcp >> $LOG 2>&1 \
+        && echo "[$(date)] MCP server image pushed, k3s pod restarted" >> $LOG \
+        || echo "[$(date)] MCP server deploy FAILED: the previous image keeps serving" >> $LOG
 fi
 
 # Redeploy the Free Tools API container (repo/tools-api -> /opt/lanos-tools-api).
@@ -99,7 +103,8 @@ if [ -d "$SITE_DIR/repo/tools-api" ]; then
     echo "[$(date)] Deploying tools-api..." >> $LOG
     mkdir -p /opt/lanos-tools-api
     cp -a $SITE_DIR/repo/tools-api/. /opt/lanos-tools-api/
-    ( cd /opt/lanos-tools-api && docker compose up -d --build ) >> $LOG 2>&1 \
+    # k3s since 2026-12-10 (onfire-apps/lanos-tools-api): build, push :<ts> + :live, restart the pod.
+    /usr/local/sbin/app-image-deploy lanos-tools-api /opt/lanos-tools-api lanos-tools-api >> $LOG 2>&1 \
         && echo "[$(date)] tools-api up" >> $LOG \
         || echo "[$(date)] tools-api deploy failed (non-fatal)" >> $LOG
 fi
