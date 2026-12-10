@@ -51,8 +51,17 @@ if [ -d "$SITE_DIR/repo/frontend" ]; then
         cp $SITE_DIR/html/index.html $SITE_DIR/html/404.html
         echo "[$(date)] 404.html written from SPA shell" >> $LOG
 
-        docker cp $SITE_DIR/nginx.conf lanos-logic-com:/etc/nginx/conf.d/default.conf 2>/dev/null && \
-        docker exec lanos-logic-com nginx -s reload >> $LOG 2>&1
+        # Served by k3s since 2026-12-10 (OnFire bead onfiremobile-6xh373.7): bake html + nginx.conf (+ the
+        # upwork html) into the image site-lanos-logic-com and restart the pod. A refused bake (no index.html,
+        # nginx -t fails) leaves the previous image serving. Rollback on websites:
+        # site-image-deploy --rollback lanos-logic-com <tag>  (--tags lists them).
+        if site-image-deploy lanos-logic-com $SITE_DIR/nginx.conf:/etc/nginx/conf.d/default.conf \
+                $SITE_DIR/html:/usr/share/nginx/html \
+                /data/websites/upwork.lanos-logic.com/html:/usr/share/nginx/upwork >> $LOG 2>&1; then
+            echo "[$(date)] baked and restarted site-lanos-logic-com" >> $LOG
+        else
+            echo "[$(date)] BAKE FAILED: the live site keeps the previous image" >> $LOG
+        fi
     else
         echo "[$(date)] BUILD/PRERENDER INCOMPLETE — keeping previous html (not wiping site)." >> $LOG
     fi
