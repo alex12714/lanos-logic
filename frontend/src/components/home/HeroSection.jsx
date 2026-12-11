@@ -119,7 +119,8 @@ const HeroSection = () => {
             variants={itemVariants}
           >
             We design and build AI automations that do the repetitive work — so you
-            grow capacity, not payroll. Fixed-price projects, live in 2–6 weeks.
+            grow capacity, not payroll. Fixed-price projects, secure by design, live in
+            2–6 weeks.
           </motion.p>
 
           {/* CTA Buttons */}

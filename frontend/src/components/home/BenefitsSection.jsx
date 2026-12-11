@@ -1,5 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
+import { Link } from 'react-router-dom';
 import { Zap, Heart, DollarSign, TrendingUp, Lightbulb, LineChart } from 'lucide-react';
 import { benefits } from '../../data/mock';
 import FadeInUp from '../common/FadeInUp';
@@ -21,7 +22,12 @@ const BenefitsSection = () => {
           </h2>
           <p className="text-gray-400 text-lg max-w-2xl mx-auto">
             Our AI solutions help businesses streamline operations, reduce costs,
-            and drive growth.
+            and drive growth. Every one is secure by design and runs on infrastructure
+            guarded around the clock by our{' '}
+            <Link to="/blog/three-layer-automated-ai-sentry" className="text-amber-400 hover:text-amber-300 underline-offset-4 hover:underline">
+              in-house 3-layer AI sentry
+            </Link>
+            .
           </p>
         </FadeInUp>
 

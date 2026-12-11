@@ -595,6 +595,119 @@ export const companyStats = [
 
 export const blogPosts = [
   {
+    id: "three-layer-ai-sentry",
+    slug: "three-layer-automated-ai-sentry",
+    title: "Secure by Design: Inside Our In-House 3-Layer Automated AI Sentry",
+    summary: "Every system we deliver runs on infrastructure guarded around the clock by a security sentry we built ourselves: an edge shield that blocks attackers, automated detectors that respond in under a minute, and an AI investigator that explains every serious incident. Here is how the three layers keep our clients' data secure.",
+    author: "Alex Podbrezsky",
+    authorRole: "Founder & CEO, Lanos Logic",
+    date: "December 11, 2026",
+    readTime: "7 min read",
+    category: "Security",
+    tags: ["AI Security", "Security Monitoring", "Incident Response", "Defense in Depth", "Data Protection", "Secure by Design"],
+    heroGradient: "from-red-900/40 to-purple-900/20",
+    content: [
+      {
+        type: "intro",
+        text: "The automations, AI agents and apps we build handle our clients' most sensitive data: customer conversations, contracts, payments and records. Delivering them securely is not an add-on, it is part of the job. That is why we built our own security sentry: a 3-layer, automated system that watches the infrastructure our clients' systems run on every minute of every day, stops attacks on its own, and calls in AI only when an incident needs real investigation."
+      },
+      {
+        type: "heading",
+        text: "Secure delivery starts before anything goes live"
+      },
+      {
+        type: "paragraph",
+        text: "Security is built into how we deliver, not bolted on at the end. Every project follows the same rules, and the sentry described below watches what we ship once it is running."
+      },
+      {
+        type: "list",
+        heading: "How we build every solution:",
+        items: [
+          "No secrets in code: every commit and every push is scanned for API keys and passwords, and a match blocks it.",
+          "Least privilege: each service and each user sees only the data it needs, enforced in the database itself with row-level security.",
+          "Encrypted everywhere: data travels over TLS, and private services are reachable only over a private network.",
+          "Hardened servers: key-only SSH, closed ports and configurations aligned with CIS Benchmarks.",
+          "Safe releases: tested builds, a recorded rollback point for every deploy and a health check before a release counts as done."
+        ]
+      },
+      {
+        type: "heading",
+        text: "Why one layer is not enough"
+      },
+      {
+        type: "paragraph",
+        text: "Any server on the internet is probed within minutes of going online. Most of that traffic is automated scanners looking for leaked configuration files, exposed admin panels and old vulnerabilities. A firewall alone cannot tell a scanner from a customer, and a human team cannot read thousands of alerts a day. Our answer is defence in depth: three automated layers, each one catching what the one before it cannot, with a person always able to step in."
+      },
+      {
+        type: "heading",
+        text: "Layer 1: The edge shield"
+      },
+      {
+        type: "paragraph",
+        text: "The first layer stops known-bad traffic before it reaches any application. It combines threat intelligence shared across a large community of defenders with our own behaviour detection. When an address starts probing for credentials, configuration files or admin pages, it is banned automatically, and the ban applies at the edge of every server at once. Most attacks end here, in seconds, without a person or an AI needing to look at them."
+      },
+      {
+        type: "heading",
+        text: "Layer 2: The watchman"
+      },
+      {
+        type: "paragraph",
+        text: "The second layer is a detection and response service we wrote in-house. Every 60 seconds it checks the security agents on every server, system metrics, uptime monitors, API traffic patterns and the health of every service. Fixed, auditable rules turn those signals into incidents, and each rule has one bounded response."
+      },
+      {
+        type: "list",
+        heading: "What the watchman can do on its own:",
+        items: [
+          "Slow down an account that suddenly reads far more data than normal, which is the typical sign of a stolen login being used to copy data.",
+          "Freeze sending for an account that starts mass-messaging, before spam or phishing reaches anyone.",
+          "Sign an account out everywhere when its session appears from too many networks at once.",
+          "Ban an attacking address at the edge, and restart a service that has stopped responding."
+        ]
+      },
+      {
+        type: "paragraph",
+        text: "Every action is small, reversible and expires on its own. Each one is written to an append-only ledger, so there is a permanent record of what was done, when and why. Owner-controlled switches decide which actions run automatically and which wait for a human to approve them."
+      },
+      {
+        type: "heading",
+        text: "Layer 3: The AI investigator"
+      },
+      {
+        type: "paragraph",
+        text: "Serious incidents need judgement, not just a rule. These go to the third layer. A fast AI pre-triage first scores the incident, then an AI investigator works through the evidence the way a security analyst would: it pulls logs, related alerts and traffic history, decides whether the activity is malicious, and writes a plain-language report that lands in our inbox within minutes."
+      },
+      {
+        type: "list",
+        heading: "Guardrails we built into the AI layer:",
+        items: [
+          "Read-only access: the investigator can look at evidence but cannot change systems on its own.",
+          "Privacy first: personal data is pseudonymised before the AI ever sees it.",
+          "Narrow authority: it may apply one of the watchman's bounded actions only when it is highly confident, only to the incident's own target and only where policy allows. Everything else is proposed for a human to approve.",
+          "No wasted effort: when the edge shield has already banned every attacking address, the AI is not called at all, so attention and budget go to incidents that are still open.",
+          "A daily spending cap, so the AI layer can never run away with cost."
+        ]
+      },
+      {
+        type: "heading",
+        text: "What this means for our clients"
+      },
+      {
+        type: "paragraph",
+        text: "The systems we deliver and host run on infrastructure that is watched every minute, where common attacks are blocked automatically, suspicious behaviour is contained in under a minute and every serious incident is investigated and explained. You get the benefit of a security operations team without paying for one, and every decision the sentry makes leaves an audit trail you can show to your own customers and auditors."
+      },
+      {
+        type: "paragraph",
+        text: "We also bring the same approach to your own systems: vulnerability scanning, penetration testing and hardening, run as an always-on service rather than a one-off report."
+      },
+      {
+        type: "cta",
+        text: "Want your systems built and watched the same way? Book a free security scoping call and we will map your risks and the fastest ways to reduce them.",
+        buttonText: "Book a Security Consultation",
+        buttonHref: "/contact"
+      }
+    ]
+  },
+  {
     id: "what-is-geo",
     slug: "what-is-geo-generative-engine-optimization",
     title: "What Is GEO? How to Get Your Business Cited by ChatGPT, Perplexity & Google AI Overviews",

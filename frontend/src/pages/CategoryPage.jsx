@@ -1,6 +1,6 @@
 import React from 'react';
 import { useParams, Link } from 'react-router-dom';
-import { ArrowRight, ArrowLeft, ChevronRight } from 'lucide-react';
+import { ArrowRight, ArrowLeft, ChevronRight, ShieldCheck } from 'lucide-react';
 import Layout from '../components/layout/Layout';
 import Seo from '../components/seo/Seo';
 import { Button } from '../components/ui/button';
@@ -146,6 +146,39 @@ const CategoryPage = () => {
           </div>
         </div>
       </section>
+
+      {/* Featured subsection (security: the in-house AI sentry) */}
+      {category.feature && (
+        <section className="relative py-14 overflow-hidden">
+          <div className="absolute inset-0 bg-[#0a0a12]" />
+          <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div className="rounded-3xl border border-white/10 bg-gradient-to-br from-[#1a1a2e] to-[#16162a] p-8 sm:p-10">
+              <p className={`text-xs font-bold uppercase tracking-widest mb-3 flex items-center gap-2 ${category.accent}`}>
+                <ShieldCheck className="w-4 h-4" />
+                {category.feature.eyebrow}
+              </p>
+              <h2 className="text-2xl sm:text-3xl font-bold text-white mb-4">{category.feature.title}</h2>
+              <p className="text-gray-400 text-lg leading-relaxed max-w-3xl mb-8">{category.feature.text}</p>
+              <ol className="grid md:grid-cols-3 gap-4 mb-8">
+                {category.feature.layers.map((layer, i) => (
+                  <li key={layer.title} className="rounded-2xl border border-white/10 bg-[#0d0d18]/60 p-5">
+                    <p className="text-sm font-bold text-amber-400 mb-1">Layer {i + 1}</p>
+                    <p className="text-lg font-semibold text-white mb-2">{layer.title}</p>
+                    <p className="text-sm text-gray-400 leading-relaxed">{layer.desc}</p>
+                  </li>
+                ))}
+              </ol>
+              <Link
+                to={category.feature.href}
+                className="inline-flex items-center gap-2 text-amber-400 hover:text-amber-300 font-semibold"
+              >
+                {category.feature.linkText}
+                <ArrowRight className="w-4 h-4" />
+              </Link>
+            </div>
+          </div>
+        </section>
+      )}
 
       {/* Other categories */}
       <section className="relative py-20 overflow-hidden">
