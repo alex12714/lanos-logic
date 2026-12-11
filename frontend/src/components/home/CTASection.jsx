@@ -54,7 +54,7 @@ const CTASection = () => {
               onClick={openBookingModal}
               className="bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-400 hover:to-amber-500 text-black font-semibold rounded-full px-10 h-16 gap-3 shadow-xl shadow-amber-500/30 hover:shadow-amber-500/50 transition-all duration-300 text-lg"
             >
-              Get Your Free Automation Audit
+              Get Your Free AI Process Audit
               <ArrowRight className="w-6 h-6" />
             </Button>
           </motion.div>

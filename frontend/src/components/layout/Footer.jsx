@@ -23,8 +23,8 @@ const Footer = () => {
               </span>
             </Link>
             <p className="text-gray-400 text-sm leading-relaxed">
-              Strategic AI Automations for Modern Businesses. We help companies
-              automate their processes and scale efficiently.
+              AI that runs business functions, beyond chat. We build AI into your
+              processes so it does the work end to end, safely and on the record.
             </p>
             <div className="flex items-center gap-4">
               {[Linkedin, Twitter, Facebook, Instagram].map((Icon, index) => (

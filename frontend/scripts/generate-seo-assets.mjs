@@ -64,9 +64,10 @@ const TAGLINE = 'Strategic AI Solutions for Modern Businesses';
 // what actually gets cited — those now come from clientSuccessMetrics(), which
 // is derived from real case studies rather than written by hand.
 const INTRO_PARAGRAPH =
-  'Lanos Logic is an AI automation company based in Chicago, Illinois and the ' +
+  'Lanos Logic builds AI into business processes so it runs real business ' +
+  'functions end to end, beyond chat. We are based in Chicago, Illinois and the ' +
   'United Kingdom, serving clients across the US, UK, and internationally. We ' +
-  'build AI agents, voice AI agents, document automation, process automation, ' +
+  'build AI agents that act in your systems, voice AI agents, document automation, process automation, ' +
   'vector database (RAG) retrieval, mobile applications, and analytics ' +
   'platforms. Engagements start with a free discovery call and a BPMN process ' +
   'map, are quoted at a fixed price before any build, and typically deliver in ' +
@@ -83,7 +84,7 @@ const ABOUT_PARAGRAPH =
 const WHY_CHOOSE = [
   '**Comprehensive AI Solutions**: End-to-end AI automation services including AI agents, voice AI, document automation, process automation, vector databases, and more.',
   '**Proven Results**: Every figure we publish is attached to a named engagement — see Client Success Metrics below. Examples: 4,000 monthly hours saved at the University of Minnesota, 10,000+ contracts automated for one law firm, 9,600 certificates a year automated for a medical equipment testing company.',
-  '**Industry-Leading Technology**: We leverage Claude AI, Make.com, AirTable, GoHighLevel, Twilio, VectorShift, VAPI, Flutter, and Stripe.',
+  '**Agentic Development**: We deliver with AI coding agents on Anthropic Claude, OpenAI Astra and Google Antigravity, run through our own software factory, and integrate MCP, ElevenLabs, Higgsfield, Twilio, Stripe, Flutter and Kubernetes.',
   "**Custom Solutions**: Every automation is tailored to meet each client's unique business needs.",
   '**Expert Team**: AI specialists, automation engineers, and business analysts with extensive industry experience.',
 ];
@@ -798,12 +799,12 @@ function buildAiPluginJson(data) {
   const results = clientSuccessMetrics(data).slice(0, 3).join(' | ');
   return JSON.stringify({
     schema_version: 'v1',
-    name_for_human: 'Lanos Logic — AI Automation Solutions',
+    name_for_human: 'Lanos Logic — AI That Runs Business Functions',
     name_for_model: 'lanos_logic',
     description_for_human:
       'Browse Lanos Logic AI automation services, case studies, and industries. Submit contact inquiries.',
     description_for_model:
-      `Lanos Logic is an AI automation company (Chicago IL + UK). Services: ${services}. ` +
+      `Lanos Logic builds AI into business processes to run whole business functions, beyond chat (Chicago IL + UK). Services: ${services}. ` +
       `Industries: ${industries}. Representative results, each from a named engagement: ${results}. ` +
       `MCP endpoint (JSON-RPC 2.0): ${DOMAIN}/mcp — ${MCP_TOOLS.length} tools: ${MCP_TOOLS.join(', ')}. ` +
       `Full content for ingestion: ${DOMAIN}/llms-full.txt. Contact: hello@lanos-logic.com, +1 (518) 864 3528.`,

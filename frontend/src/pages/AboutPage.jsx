@@ -53,7 +53,7 @@ const AboutPage = () => {
   return (
     <Layout>
       <Seo
-        title="About Lanos Logic — AI Automation Experts & Our Team"
+        title="About Lanos Logic — AI That Runs Business Functions"
         description="Meet the Lanos Logic team of AI and automation experts. Learn our story, values, and how we help businesses transform operations with intelligent automation."
         path="/about"
         jsonLd={jsonLd}
@@ -71,11 +71,11 @@ const AboutPage = () => {
               About <span className="text-amber-400">Lanos Logic</span>
             </h1>
             <p className="text-gray-400 text-lg leading-relaxed">
-              Lanos Logic is an AI automation company that helps businesses
-              transform their operations through intelligent automation — AI
-              agents, voice AI, document and process automation, vector
-              databases, and custom mobile apps — delivered by a team of AI and
-              automation experts.
+              Lanos Logic builds AI into business processes so it runs real
+              business functions end to end, beyond chat: AI agents that act in
+              your systems, voice AI, document and process automation, vector
+              databases, and custom mobile apps, delivered by a team of AI
+              engineers using agentic development.
             </p>
           </div>
         </div>

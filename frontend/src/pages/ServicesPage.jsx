@@ -166,7 +166,7 @@ const ServicesPage = () => {
               asChild
             >
               <Link to="/contact">
-                Get Your Free Automation Audit
+                Get Your Free AI Process Audit
                 <ArrowRight className="w-5 h-5" />
               </Link>
             </Button>

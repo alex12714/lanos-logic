@@ -54,15 +54,15 @@ const HomePage = () => {
   return (
     <Layout>
       <Seo
-        title="Lanos Logic — Strategic AI Automation Solutions for Modern Businesses"
-        description="Lanos Logic builds AI agents, voice AI, document and process automation, vector databases, and mobile apps that help companies automate operations and scale efficiently. Book a free discovery call."
+        title="Lanos Logic — AI That Runs Business Functions, Beyond Chat"
+        description="Lanos Logic builds AI into your business processes to run whole functions end to end, beyond chat: intake, onboarding, scheduling, documents, finance operations, sales follow-up and support. Secure by design. Book a free discovery call."
         path="/"
         jsonLd={[
           howToSchema,
           speakableWebPage({
-            name: 'Lanos Logic — Strategic AI Automation Solutions',
+            name: 'Lanos Logic — AI That Runs Business Functions',
             description:
-              'Lanos Logic builds AI agents, voice AI, document and process automation, vector databases, and mobile apps that help companies automate operations and scale efficiently.',
+              'Lanos Logic builds AI into business processes to run whole business functions end to end, beyond chat, with AI agents, voice AI, document and process automation and mobile apps.',
             url: '/',
           }),
         ]}

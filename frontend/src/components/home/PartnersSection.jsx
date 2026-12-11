@@ -18,7 +18,7 @@ const PartnersSection = () => {
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <FadeInUp className="text-center mb-16">
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-6">
-            Helping Businesses Automate Their Revenue
+            AI That Does the Work, Not Just the Talking
           </h2>
           <p className="text-gray-400 text-lg max-w-3xl mx-auto mb-8 leading-relaxed">
             We build with Anthropic Claude, OpenAI Astra and Google Antigravity,

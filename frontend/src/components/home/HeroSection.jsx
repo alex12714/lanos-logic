@@ -106,10 +106,10 @@ const HeroSection = () => {
             className="text-5xl sm:text-6xl lg:text-7xl font-bold leading-tight"
             variants={itemVariants}
           >
-            <span className="text-white">Scale your business </span>
+            <span className="text-white">AI that runs your business, </span>
             <br />
             <span className="bg-gradient-to-r from-amber-400 via-amber-300 to-amber-500 bg-clip-text text-transparent">
-              without scaling your team.
+              not just your chat window.
             </span>
           </motion.h1>
 
@@ -118,9 +118,11 @@ const HeroSection = () => {
             className="page-intro text-gray-400 text-lg sm:text-xl max-w-3xl mx-auto leading-relaxed"
             variants={itemVariants}
           >
-            We design and build AI automations that do the repetitive work — so you
-            grow capacity, not payroll. Fixed-price projects, secure by design, live in
-            2–6 weeks.
+            We build AI into your business processes, where it runs whole functions
+            end to end: intake, onboarding, scheduling, documents, finance operations,
+            sales follow-up and support. It acts in your systems, hands exceptions to
+            your team and logs every step. Fixed-price projects, secure by design, live
+            in 2–6 weeks.
           </motion.p>
 
           {/* CTA Buttons */}
@@ -133,7 +135,7 @@ const HeroSection = () => {
               onClick={openBookingModal}
               className="bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-400 hover:to-amber-500 text-black font-semibold rounded-full px-8 h-14 gap-2 shadow-lg shadow-amber-500/25 hover:shadow-amber-500/40 transform hover:scale-105 transition-all duration-300"
             >
-              Get Your Free Automation Audit
+              Get Your Free AI Process Audit
               <ArrowRight className="w-5 h-5" />
             </Button>
             <Button
