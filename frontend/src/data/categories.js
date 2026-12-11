@@ -57,9 +57,9 @@ export const categories = [
       title: 'Our 3-layer automated AI sentry',
       text: 'Every solution we deliver runs on infrastructure guarded around the clock by a security sentry we built ourselves. It blocks attacks on its own, contains suspicious activity in under a minute and calls in AI only when an incident needs real investigation, so our clients\' data stays secure.',
       layers: [
-        { title: 'Edge shield', desc: 'Known attackers and scanners are banned automatically at the edge of every server, in seconds.' },
-        { title: 'Watchman', desc: 'In-house detectors check every server and service every 60 seconds and take small, reversible actions with a full audit trail.' },
-        { title: 'AI investigator', desc: 'Serious incidents are investigated by AI with read-only access and pseudonymised data, and explained in a plain-language report.' },
+        { title: 'Edge shield', desc: 'CrowdSec bans known attackers and scanners automatically at the edge of every server, in seconds.' },
+        { title: 'Watchman', desc: 'In-house detectors read Prometheus metrics and container health every 60 seconds and take small, reversible actions with a full audit trail.' },
+        { title: 'AI investigator', desc: 'Serious incidents are investigated by Anthropic Claude with read-only access and pseudonymised data, and explained in a plain-language report.' },
       ],
       href: '/blog/three-layer-automated-ai-sentry',
       linkText: 'Read how the sentry works',

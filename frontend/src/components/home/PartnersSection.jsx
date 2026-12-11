@@ -21,9 +21,10 @@ const PartnersSection = () => {
             Helping Businesses Automate Their Revenue
           </h2>
           <p className="text-gray-400 text-lg max-w-3xl mx-auto mb-8 leading-relaxed">
-            With powerful automation platforms like Make.com, AirTable, DocuSign,
-            Miro, GoHighLevel, Pandadoc, and Twilio, we craft bespoke workflows
-            and apps specific to your business.
+            We build with Anthropic Claude, OpenAI Astra and Google Antigravity,
+            connect them to your tools through MCP, and integrate the platforms
+            you already use, like Stripe, Twilio, DocuSign and AirTable, to craft
+            bespoke workflows and apps specific to your business.
           </p>
           <p className="text-gray-300 mb-8">
             We specialize in serving{' '}
@@ -61,7 +62,7 @@ const PartnersSection = () => {
           transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
         >
           <h3 className="text-center text-gray-400 mb-8 text-sm font-medium tracking-wider uppercase">
-            Powered by Industry-Leading Platforms
+            Our Technology Stack
           </h3>
           <div className="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-6 gap-8">
             {platformLogos.map((platform, index) => (
@@ -78,19 +79,27 @@ const PartnersSection = () => {
                 }}
               >
                 <div className="w-16 h-16 rounded-xl bg-white/5 flex items-center justify-center overflow-hidden group-hover:bg-white/10 transition-all duration-300 group-hover:scale-110">
-                  <img
-                    src={platform.logo}
-                    alt={`${platform.name} platform logo`}
-                    width="40"
-                    height="40"
-                    loading="lazy"
-                    decoding="async"
-                    className="w-10 h-10 object-contain filter grayscale group-hover:grayscale-0 transition-all duration-300"
-                    onError={(e) => {
-                      e.target.style.display = 'none';
-                      e.target.parentElement.innerHTML = `<div class="w-10 h-10 rounded bg-gradient-to-br from-amber-500/30 to-purple-500/30 flex items-center justify-center"><span class="text-white text-xs font-bold">${platform.name.substring(0, 2)}</span></div>`;
-                    }}
-                  />
+                  {platform.logo ? (
+                    <img
+                      src={platform.logo}
+                      alt={`${platform.name} platform logo`}
+                      width="40"
+                      height="40"
+                      loading="lazy"
+                      decoding="async"
+                      className="w-10 h-10 object-contain filter grayscale group-hover:grayscale-0 transition-all duration-300"
+                      onError={(e) => {
+                        e.target.style.display = 'none';
+                        e.target.parentElement.innerHTML = `<div class="w-10 h-10 rounded bg-gradient-to-br from-amber-500/30 to-purple-500/30 flex items-center justify-center"><span class="text-white text-xs font-bold">${platform.name.substring(0, 2)}</span></div>`;
+                      }}
+                    />
+                  ) : (
+                    <div className="w-10 h-10 rounded bg-gradient-to-br from-amber-500/30 to-purple-500/30 flex items-center justify-center">
+                      <span className="text-white text-xs font-bold">
+                        {platform.name.split(' ').map((w) => w[0]).join('').slice(0, 2)}
+                      </span>
+                    </div>
+                  )}
                 </div>
                 <span className="text-xs text-gray-500 group-hover:text-gray-300 transition-colors text-center">
                   {platform.name}

@@ -17,18 +17,18 @@ export const heroFeatures = [
 ];
 
 export const platformLogos = [
-  { name: "Make.com", logo: "/make-logo.webp" },
-  { name: "AirTable", logo: "/airtable-logo.webp" },
-  { name: "DocuSign", logo: "/docusign-logo-new.png" },
-  { name: "Miro", logo: "/miro-logo.webp" },
-  { name: "GoHighLevel", logo: "/gohighlevel-logo-new.webp" },
-  { name: "ClickUp", logo: "/clickup-logo.png" },
-  { name: "Claude AI", logo: "/claude-logo.webp" },
-  { name: "VectorShift", logo: "/vectorshift-logo-new.webp" },
+  { name: "Anthropic Claude", logo: "/claude-logo.webp" },
+  { name: "OpenAI Astra", logo: null },
+  { name: "Google Antigravity", logo: null },
+  { name: "MCP", logo: "/mcp-logo.svg" },
+  { name: "ElevenLabs", logo: "/elevenlabs-logo.svg" },
+  { name: "Higgsfield", logo: null },
+  { name: "Kubernetes", logo: "/kubernetes-logo.svg" },
   { name: "Flutter", logo: "/flutter-logo.webp" },
-  { name: "Twilio", logo: "/twilio-logo.webp" },
   { name: "Stripe", logo: "/stripe-logo.webp" },
-  { name: "VAPI", logo: "/vapi-logo.webp" }
+  { name: "Twilio", logo: "/twilio-logo.webp" },
+  { name: "DocuSign", logo: "/docusign-logo-new.png" },
+  { name: "AirTable", logo: "/airtable-logo.webp" }
 ];
 
 export const industries = [
@@ -164,8 +164,8 @@ export const services = [
     icon: "Bot",
     href: "/services/ai-agents",
     features: [
-      "Natural Language Processing",
-      "Contextual Understanding",
+      "Built on Anthropic Claude and OpenAI Astra",
+      "MCP connections to your tools and data",
       "Multi-task Automation"
     ],
     benefits: [
@@ -181,7 +181,7 @@ export const services = [
     icon: "Phone",
     href: "/services/voice-ai-agents",
     features: [
-      "Natural Voice Synthesis",
+      "Natural ElevenLabs Voices",
       "Real-time Conversation",
       "Call Routing & Handling"
     ],
@@ -232,7 +232,7 @@ export const services = [
     icon: "Share2",
     href: "/services/social-media-automation",
     features: [
-      "Content Generation",
+      "AI Copy and Higgsfield Video",
       "Auto Scheduling",
       "Engagement Management"
     ],
@@ -604,7 +604,7 @@ export const blogPosts = [
     date: "December 11, 2026",
     readTime: "7 min read",
     category: "Security",
-    tags: ["AI Security", "Security Monitoring", "Incident Response", "Defense in Depth", "Data Protection", "Secure by Design"],
+    tags: ["AI Security", "CrowdSec", "Prometheus", "Grafana", "Sentry", "Kubernetes", "Incident Response", "Secure by Design"],
     heroGradient: "from-red-900/40 to-purple-900/20",
     content: [
       {
@@ -627,6 +627,8 @@ export const blogPosts = [
           "Least privilege: each service and each user sees only the data it needs, enforced in the database itself with row-level security.",
           "Encrypted everywhere: data travels over TLS, and private services are reachable only over a private network.",
           "Hardened servers: key-only SSH, closed ports and configurations aligned with CIS Benchmarks.",
+          "Isolated workloads: every service runs in its own Docker container, orchestrated by Kubernetes, so one failure or compromise stays contained.",
+          "Errors caught early: Sentry reports application errors the moment they happen, with the context needed to fix them.",
           "Safe releases: tested builds, a recorded rollback point for every deploy and a health check before a release counts as done."
         ]
       },
@@ -644,7 +646,7 @@ export const blogPosts = [
       },
       {
         type: "paragraph",
-        text: "The first layer stops known-bad traffic before it reaches any application. It combines threat intelligence shared across a large community of defenders with our own behaviour detection. When an address starts probing for credentials, configuration files or admin pages, it is banned automatically, and the ban applies at the edge of every server at once. Most attacks end here, in seconds, without a person or an AI needing to look at them."
+        text: "The first layer stops known-bad traffic before it reaches any application. It runs on CrowdSec, which combines threat intelligence shared across a large community of defenders with our own behaviour detection. When an address starts probing for credentials, configuration files or admin pages, it is banned automatically, and the ban applies at the edge of every server at once. Most attacks end here, in seconds, without a person or an AI needing to look at them."
       },
       {
         type: "heading",
@@ -652,7 +654,7 @@ export const blogPosts = [
       },
       {
         type: "paragraph",
-        text: "The second layer is a detection and response service we wrote in-house. Every 60 seconds it checks the security agents on every server, system metrics, uptime monitors, API traffic patterns and the health of every service. Fixed, auditable rules turn those signals into incidents, and each rule has one bounded response."
+        text: "The second layer is a detection and response service we wrote in-house. Every 60 seconds it checks the security agents on every server, Prometheus metrics and alerts, uptime monitors, API traffic patterns and the health of every container. Grafana dashboards give our engineers the same picture at a glance. Fixed, auditable rules turn those signals into incidents, and each rule has one bounded response."
       },
       {
         type: "list",
@@ -674,7 +676,7 @@ export const blogPosts = [
       },
       {
         type: "paragraph",
-        text: "Serious incidents need judgement, not just a rule. These go to the third layer. A fast AI pre-triage first scores the incident, then an AI investigator works through the evidence the way a security analyst would: it pulls logs, related alerts and traffic history, decides whether the activity is malicious, and writes a plain-language report that lands in our inbox within minutes."
+        text: "Serious incidents need judgement, not just a rule. These go to the third layer. A fast AI pre-triage first scores the incident, then an AI investigator built on Anthropic Claude works through the evidence the way a security analyst would: it pulls logs, related alerts and traffic history, decides whether the activity is malicious, and writes a plain-language report that lands in our inbox within minutes."
       },
       {
         type: "list",
