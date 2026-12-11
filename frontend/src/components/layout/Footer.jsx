@@ -23,8 +23,8 @@ const Footer = () => {
               </span>
             </Link>
             <p className="text-gray-400 text-sm leading-relaxed">
-              AI that runs business functions, beyond chat. We build AI into your
-              processes so it does the work end to end, safely and on the record.
+              Production AI for law firms and medical practices. Built to
+              compliance standards, live in weeks.
             </p>
             <div className="flex items-center gap-4">
               {[Linkedin, Twitter, Facebook, Instagram].map((Icon, index) => (

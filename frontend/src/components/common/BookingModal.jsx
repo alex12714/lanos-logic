@@ -26,8 +26,8 @@ const BookingModal = ({ isOpen, onClose }) => {
           {/* Header */}
           <div className="flex items-center justify-between p-6 border-b border-white/10">
             <div>
-              <h2 className="text-2xl font-bold text-white">Book Your Free AI Process Audit</h2>
-              <p className="text-gray-400 mt-1">A no-obligation review of your highest-ROI automations — pick a time that works for you</p>
+              <h2 className="text-2xl font-bold text-white">Book a 30-Minute Workflow Review</h2>
+              <p className="text-gray-400 mt-1">Walk us through one workflow and get a plan and a fixed-price quote - pick a time that works for you</p>
             </div>
             <Button
               variant="ghost"

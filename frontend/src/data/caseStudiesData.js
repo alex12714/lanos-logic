@@ -2354,12 +2354,11 @@ export const allCaseStudies = [
 // Featured case study IDs for homepage display (6 most impressive)
 export const featuredCaseStudies = [
   'us-immigration-law-firm-ai-case-management-platform',
-  '247-voice-ai-agent-qualifies-100-leads-per-week',
-  'speed-to-lead-voice-ai-500-weekly-calls-nyc-hair-salon',
-  'data-driven-automation-boosts-sales-agency-147k',
-  'care-company-payment-collection-qb-stripe',
-  'ios-flutter-mobile-app-chicago-music-vendor',
   'medical-equipment-testing-automated-crm-pdf-certificates',
+  'law-firm-document-flow-docusign-contract-automation',
+  'us-pharmaceutical-prescriptions-automation',
+  'care-company-payment-collection-qb-stripe',
+  '247-voice-ai-agent-qualifies-100-leads-per-week',
 ];
 
 // Filter categories for case study browsing

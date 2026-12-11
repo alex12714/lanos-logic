@@ -103,13 +103,13 @@ const HeroSection = () => {
         >
           {/* Main Heading */}
           <motion.h1
-            className="text-5xl sm:text-6xl lg:text-7xl font-bold leading-tight"
+            className="text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight"
             variants={itemVariants}
           >
-            <span className="text-white">AI that runs your business, </span>
+            <span className="text-white">Production AI for law and medical practices.</span>
             <br />
             <span className="bg-gradient-to-r from-amber-400 via-amber-300 to-amber-500 bg-clip-text text-transparent">
-              not just your chat window.
+              Built to compliance standards, live in weeks.
             </span>
           </motion.h1>
 
@@ -118,11 +118,9 @@ const HeroSection = () => {
             className="page-intro text-gray-400 text-lg sm:text-xl max-w-3xl mx-auto leading-relaxed"
             variants={itemVariants}
           >
-            We build AI into your business processes, where it runs whole functions
-            end to end: intake, onboarding, scheduling, documents, finance operations,
-            sales follow-up and support. It acts in your systems, hands exceptions to
-            your team and logs every step. Fixed-price projects, secure by design, live
-            in 2–6 weeks.
+            AI that runs your intake, document processing and case management, not
+            just a chat window. We go beyond no-code glue: when automation is not
+            enough, we build the full platform, on infrastructure you own.
           </motion.p>
 
           {/* CTA Buttons */}
@@ -135,7 +133,7 @@ const HeroSection = () => {
               onClick={openBookingModal}
               className="bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-400 hover:to-amber-500 text-black font-semibold rounded-full px-8 h-14 gap-2 shadow-lg shadow-amber-500/25 hover:shadow-amber-500/40 transform hover:scale-105 transition-all duration-300"
             >
-              Get Your Free AI Process Audit
+              Book a 30-minute workflow review
               <ArrowRight className="w-5 h-5" />
             </Button>
             <Button
@@ -162,7 +160,7 @@ const HeroSection = () => {
             className="text-gray-500 text-sm pt-5"
             variants={itemVariants}
           >
-            Free audit · Fixed-price quote · We build until you’re satisfied
+            30-minute call · Fixed-price quote · You own the code and the keys
           </motion.p>
 
           {/* Proof / trust bar */}

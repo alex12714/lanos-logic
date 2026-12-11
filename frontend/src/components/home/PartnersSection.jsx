@@ -27,11 +27,11 @@ const PartnersSection = () => {
             bespoke workflows and apps specific to your business.
           </p>
           <p className="text-gray-300 mb-8">
-            We specialize in serving{' '}
-            <span className="text-amber-400 font-medium">marketing agencies</span>,{' '}
-            <span className="text-amber-400 font-medium">sales agencies</span>, and{' '}
-            <span className="text-amber-400 font-medium">businesses across multiple verticals</span>{' '}
-            with tailored automation solutions that drive growth and efficiency.
+            We specialize in{' '}
+            <span className="text-amber-400 font-medium">law firms</span>,{' '}
+            <span className="text-amber-400 font-medium">medical practices</span> and{' '}
+            <span className="text-amber-400 font-medium">other regulated businesses</span>{' '}
+            that need AI built to compliance standards.
           </p>
           <p className="text-xl text-white font-medium mb-8">
             Ready for the leap? We&apos;re here to make it count.

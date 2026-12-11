@@ -10,6 +10,7 @@ import ServicesSection from '../components/home/ServicesSection';
 import CaseStudiesSection from '../components/home/CaseStudiesSection';
 import BenefitsSection from '../components/home/BenefitsSection';
 import ProcessSection from '../components/home/ProcessSection';
+import OffersSection from '../components/home/OffersSection';
 import TestimonialsSection from '../components/home/TestimonialsSection';
 import CTASection from '../components/home/CTASection';
 import ContactFormSection from '../components/home/ContactFormSection';
@@ -19,27 +20,27 @@ import { speakableWebPage } from '../lib/seo';
 const howToSchema = {
   '@context': 'https://schema.org',
   '@type': 'HowTo',
-  name: 'How Lanos Logic Implements AI Automation',
+  name: 'Production Pilot in 4 Weeks',
   description:
-    'Lanos Logic 3-phase process for deploying AI automation solutions that deliver measurable business results.',
+    'How Lanos Logic takes one workflow from map to live production system in 4 weeks. The client owns the infrastructure and keys.',
   step: [
     {
       '@type': 'HowToStep',
       position: 1,
-      name: 'Analyze',
-      text: 'Plan, analyze, and blueprint business processes using BPMN methodology and documentation to identify automation opportunities and ROI potential.',
+      name: 'Week 1: Discovery and workflow map',
+      text: 'Map the workflow end to end and agree how the pilot is measured in hours saved and turnaround time.',
     },
     {
       '@type': 'HowToStep',
       position: 2,
-      name: 'Prepare',
-      text: 'Refine and align processes with future state planning, configure integrations, build data pipelines, and prepare the technical infrastructure.',
+      name: 'Weeks 2-3: Build with real data',
+      text: 'Build on the client\'s real documents and cases, with weekly check-ins.',
     },
     {
       '@type': 'HowToStep',
       position: 3,
-      name: 'Implement',
-      text: 'Deploy automations that deliver immediate results, with performance monitoring and iterative optimization for peak efficiency.',
+      name: 'Week 4: Launch, monitoring, handoff',
+      text: 'Go live with monitoring and audit trails, train the team and hand over documentation and keys.',
     },
   ],
 };
@@ -54,15 +55,15 @@ const HomePage = () => {
   return (
     <Layout>
       <Seo
-        title="Lanos Logic — AI That Runs Business Functions, Beyond Chat"
-        description="Lanos Logic builds AI into your business processes to run whole functions end to end, beyond chat: intake, onboarding, scheduling, documents, finance operations, sales follow-up and support. Secure by design. Book a free discovery call."
+        title="Lanos Logic - Production AI for Law Firms and Medical Practices"
+        description="Lanos Logic builds production-grade AI for law firms and medical practices: intake, document processing, case management, AI agents and custom SaaS. Built to compliance standards, live in weeks. Book a 30-minute workflow review."
         path="/"
         jsonLd={[
           howToSchema,
           speakableWebPage({
-            name: 'Lanos Logic — AI That Runs Business Functions',
+            name: 'Lanos Logic - Production AI for Law Firms and Medical Practices',
             description:
-              'Lanos Logic builds AI into business processes to run whole business functions end to end, beyond chat, with AI agents, voice AI, document and process automation and mobile apps.',
+              'Lanos Logic builds production-grade AI systems for law firms and medical practices: intake, document processing, case management, AI agents and custom SaaS, built to enterprise and government standards.',
             url: '/',
           }),
         ]}
@@ -75,6 +76,7 @@ const HomePage = () => {
       <CaseStudiesSection />
       <BenefitsSection />
       <ProcessSection />
+      <OffersSection />
       <TestimonialsSection />
       <FaqSection
         faqs={homeFaqs}

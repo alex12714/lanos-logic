@@ -31,16 +31,16 @@ const CTASection = () => {
         <FadeInUp>
           <div className="inline-flex items-center gap-2 bg-amber-500/10 border border-amber-500/30 rounded-full px-4 py-2 mb-6">
             <Sparkles className="w-4 h-4 text-amber-400" />
-            <span className="text-amber-400 text-sm font-medium">Ready to Transform?</span>
+            <span className="text-amber-400 text-sm font-medium">30 minutes, no obligation</span>
           </div>
 
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-6">
-            Ready to Transform Your Business with AI?
+            See What AI Can Run in Your Practice
           </h2>
           <p className="text-gray-400 text-lg mb-10 max-w-2xl mx-auto">
-            Get a free AI Automation Audit — a no-obligation map of your
-            highest-ROI automations, a clear process blueprint, and a fixed-price
-            quote. No hard sell, just a plan.
+            Walk us through one workflow. In 30 minutes we will show you where AI can
+            take over, what a 4-week production pilot would deliver, and what it
+            costs. No hard sell, just a plan.
           </p>
 
           <motion.div
@@ -54,13 +54,13 @@ const CTASection = () => {
               onClick={openBookingModal}
               className="bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-400 hover:to-amber-500 text-black font-semibold rounded-full px-10 h-16 gap-3 shadow-xl shadow-amber-500/30 hover:shadow-amber-500/50 transition-all duration-300 text-lg"
             >
-              Get Your Free AI Process Audit
+              Book a 30-minute workflow review
               <ArrowRight className="w-6 h-6" />
             </Button>
           </motion.div>
 
           <p className="text-gray-500 text-sm mt-6">
-            Fixed-price quote · Live in 2–6 weeks · We build until you’re satisfied
+            Fixed-price quote · Production pilot in 4 weeks · You own the keys
           </p>
         </FadeInUp>
       </div>

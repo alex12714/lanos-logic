@@ -62,10 +62,10 @@ const ServiceDetailPage = () => {
   const isGeo = service.id === 'agentic-seo-geo';
   const auditLabel = isGeo
     ? 'Get Your Free GEO Visibility Audit'
-    : 'Get Your Free AI Process Audit';
+    : 'Book a 30-minute workflow review';
   const auditSubtitle = isGeo
     ? 'Get a free GEO Visibility Audit — see exactly where AI engines do (and don’t) cite you, and how to fix it.'
-    : 'Get a free AI Automation Audit — a no-obligation plan of your highest-ROI automations and a fixed-price quote.';
+    : 'Walk us through one workflow in a 30-minute review and get a plan for a 4-week production pilot with a fixed-price quote.';
   const jsonLd = [
     serviceSchema(service),
     breadcrumb([

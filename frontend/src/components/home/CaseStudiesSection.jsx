@@ -24,12 +24,12 @@ const CaseStudiesSection = () => {
             {allCaseStudies.length}+ Completed Projects
           </Badge>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-4">
-            Real automations. <span className="text-amber-400">Measurable results.</span>
+            Production systems. <span className="text-amber-400">Measurable results.</span>
           </h2>
           <p className="text-gray-400 text-lg max-w-2xl mx-auto">
-            Not demos — shipped projects with the numbers to prove it: thousands of
-            hours saved, staff redeployed, and revenue recovered across real
-            businesses.
+            Not demos - shipped systems with the numbers to prove it: 300+ hours a
+            month saved at an immigration law firm, 10,000+ contracts automated for
+            another, and 9,600 medical compliance certificates generated a year.
           </p>
         </FadeInUp>
 

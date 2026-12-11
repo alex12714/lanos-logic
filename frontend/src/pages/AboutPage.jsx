@@ -30,7 +30,7 @@ const AboutPage = () => {
     {
       icon: Zap,
       title: 'Innovation',
-      description: 'We stay at the forefront of AI technology to deliver cutting-edge solutions.'
+      description: 'We use the newest proven AI tools and put them into production only once they are reliable.'
     }
   ];
 
@@ -71,11 +71,10 @@ const AboutPage = () => {
               About <span className="text-amber-400">Lanos Logic</span>
             </h1>
             <p className="text-gray-400 text-lg leading-relaxed">
-              Lanos Logic builds AI into business processes so it runs real
-              business functions end to end, beyond chat: AI agents that act in
-              your systems, voice AI, document and process automation, vector
-              databases, and custom mobile apps, delivered by a team of AI
-              engineers using agentic development.
+              Lanos Logic builds production-grade AI systems for law firms and
+              medical practices: intake, document processing, case management, AI
+              agents and custom SaaS. We work to enterprise and government
+              standards, at a small-firm price.
             </p>
           </div>
         </div>
@@ -155,8 +154,8 @@ const AboutPage = () => {
                   weren&apos;t flexible enough to meet their evolving needs.
                 </p>
                 <p>
-                  That&apos;s why we built Lanos Logic — to bridge the gap between
-                  cutting-edge AI technology and practical business applications.
+                  That&apos;s why we built Lanos Logic - to bridge the gap between
+                  new AI technology and systems that work in production.
                   Our solutions are designed to be powerful yet accessible,
                   enabling businesses of all sizes to benefit from AI automation.
                 </p>

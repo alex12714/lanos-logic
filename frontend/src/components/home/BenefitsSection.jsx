@@ -1,12 +1,12 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
-import { Zap, Heart, DollarSign, TrendingUp, Lightbulb, LineChart } from 'lucide-react';
+import { Zap, Scale, ShieldCheck, Layers, Award } from 'lucide-react';
 import { benefits } from '../../data/mock';
 import FadeInUp from '../common/FadeInUp';
 import { useReducedMotion } from '../../hooks/useReducedMotion';
 
-const iconMap = { Zap, Heart, DollarSign, TrendingUp, Lightbulb, LineChart };
+const iconMap = { Scale, ShieldCheck, Layers, Award };
 
 const BenefitsSection = () => {
   const prefersReduced = useReducedMotion();
@@ -18,12 +18,13 @@ const BenefitsSection = () => {
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <FadeInUp className="text-center mb-16">
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-4">
-            Transform Your Business Operations
+            Why Firms Choose Lanos Logic
           </h2>
           <p className="text-gray-400 text-lg max-w-2xl mx-auto">
-            Our AI solutions help businesses streamline operations, reduce costs,
-            and drive growth. Every one is secure by design and runs on infrastructure
-            guarded around the clock by our{' '}
+            We ship working systems, not slide decks. We handle the compliance and
+            custom engineering that no-code tools cannot, and we build for production,
+            with monitoring and governance from day one, guarded around the clock by
+            our{' '}
             <Link to="/blog/three-layer-automated-ai-sentry" className="text-amber-400 hover:text-amber-300 underline-offset-4 hover:underline">
               in-house 3-layer AI sentry
             </Link>
@@ -31,7 +32,7 @@ const BenefitsSection = () => {
           </p>
         </FadeInUp>
 
-        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
           {benefits.map((benefit, index) => {
             const IconComponent = iconMap[benefit.icon] || Zap;
             return (

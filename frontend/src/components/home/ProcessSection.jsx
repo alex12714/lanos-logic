@@ -15,16 +15,15 @@ const ProcessSection = () => {
         <FadeInUp className="text-center mb-16">
           <div className="inline-flex items-center gap-2 bg-amber-500/10 border border-amber-500/30 rounded-full px-4 py-2 mb-5">
             <span className="text-amber-400 text-sm font-semibold tracking-wide">
-              The ROI-First Method™
+              Production Pilot in 4 Weeks
             </span>
           </div>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-4">
-            We lead with ROI, not technology
+            From workflow map to live system in 4 weeks
           </h2>
           <p className="text-gray-400 text-lg max-w-2xl mx-auto">
-            The ROI-First Method is our three-phase approach — Analyze, Prepare,
-            Implement — that targets your highest-return workflows first, so every
-            automation pays for itself before we move to the next.
+            Every engagement starts with one production pilot on your highest-value
+            workflow. You see it working on real data before you commit to more.
           </p>
         </FadeInUp>
 
@@ -51,7 +50,7 @@ const ProcessSection = () => {
                 whileHover={prefersReduced ? {} : { scale: 1.1 }}
                 transition={{ type: 'spring', stiffness: 300, damping: 20 }}
               >
-                <span className="text-xl font-bold text-black">{step.step}</span>
+                <span className="text-lg font-bold text-black">{step.step}</span>
               </motion.div>
 
               {/* Content Card */}
@@ -64,7 +63,7 @@ const ProcessSection = () => {
         </div>
 
         <FadeInUp delay={0.3} className="text-center mt-12">
-          <p className="text-gray-300 text-lg">Faster money collection and faster onboarding!</p>
+          <p className="text-gray-300 text-lg">You own the infrastructure and the keys. No lock-in.</p>
         </FadeInUp>
       </div>
     </section>

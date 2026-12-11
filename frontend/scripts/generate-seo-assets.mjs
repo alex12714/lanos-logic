@@ -64,8 +64,11 @@ const TAGLINE = 'Strategic AI Solutions for Modern Businesses';
 // what actually gets cited — those now come from clientSuccessMetrics(), which
 // is derived from real case studies rather than written by hand.
 const INTRO_PARAGRAPH =
-  'Lanos Logic builds AI into business processes so it runs real business ' +
-  'functions end to end, beyond chat. We are based in Chicago, Illinois and the ' +
+  'Lanos Logic builds production-grade AI systems for law firms and medical ' +
+  'practices: intake, document processing, case management, AI agents and ' +
+  'custom SaaS, built to enterprise and government standards at a small-firm ' +
+  'price. Every engagement starts with a 4-week production pilot, and the ' +
+  'client owns the infrastructure and keys. We are based in Chicago, Illinois and the ' +
   'United Kingdom, serving clients across the US, UK, and internationally. We ' +
   'build AI agents that act in your systems, voice AI agents, document automation, process automation, ' +
   'vector database (RAG) retrieval, mobile applications, and analytics ' +

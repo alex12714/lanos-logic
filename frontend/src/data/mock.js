@@ -453,54 +453,72 @@ export const testimonials = [
   }
 ];
 
+// Home "Why Lanos Logic" differentiators (rendered by BenefitsSection).
 export const benefits = [
   {
-    title: "Increase Efficiency",
-    description: "Automate repetitive tasks and workflows to free up your team's time for strategic initiatives.",
-    icon: "Zap"
+    title: "Vertical depth in law and medicine",
+    description: "We built a production immigration-law case management platform that paralegals use every day across two offices: 13 visa tracks, AI document intelligence and USCIS form autofill.",
+    icon: "Scale"
   },
   {
-    title: "Enhance Customer Experience",
-    description: "Provide 24/7 support and personalized interactions through AI-powered assistants.",
-    icon: "Heart"
+    title: "Compliance first",
+    description: "Zero-data-retention AI setups, full audit trails and human-in-the-loop by design. Governance is included in every build, not sold as an extra.",
+    icon: "ShieldCheck"
   },
   {
-    title: "Reduce Operational Costs",
-    description: "Cut expenses by automating manual processes and reducing human error.",
-    icon: "DollarSign"
+    title: "Full stack, not just Zapier",
+    description: "From Make and n8n automations to custom apps, vector search on Qdrant and AI agents that act in your systems. When automation is not enough, we build the platform.",
+    icon: "Layers"
   },
   {
-    title: "Scale Operations Seamlessly",
-    description: "Handle increased workloads without proportionally increasing headcount or costs.",
-    icon: "TrendingUp"
+    title: "Senior engineering, fair pricing",
+    description: "Enterprise-grade delivery without big-consultancy rates. US entity, US-hours availability and the same senior engineers from first call to launch.",
+    icon: "Award"
+  }
+];
+
+// Home pricing: set price to a number to show "Starting at $N" (monthly adds "/mo");
+// null shows the fallback text, so the live site never shows a placeholder.
+export const offers = [
+  {
+    title: "Law Firm Intake Automation",
+    description: "Smart intake forms, conflict checks, engagement letters and matter creation, with every new client opened without rekeying.",
+    price: null,
   },
   {
-    title: "Gain Actionable Insights",
-    description: "Leverage AI-powered analytics to make data-driven decisions and identify opportunities.",
-    icon: "Lightbulb"
+    title: "Document Processing & Extraction",
+    description: "AI reads PDFs, scans and forms, extracts the fields you need, validates them and files them with an audit trail.",
+    price: null,
   },
   {
-    title: "Increase Revenue",
-    description: "Generate more leads, improve conversion rates, and boost customer retention.",
-    icon: "LineChart"
+    title: "Custom AI Platform / SaaS Build",
+    description: "A full platform when automation is not enough: case management, client portals and AI agents, on infrastructure you own.",
+    price: null,
+    custom: true,
+  },
+  {
+    title: "Monthly Support & Monitoring",
+    description: "24/7 monitoring by our in-house AI sentry, fixes, model updates and a monthly report on hours saved.",
+    price: null,
+    monthly: true,
   }
 ];
 
 export const processSteps = [
   {
-    step: 1,
-    title: "Analyze",
-    description: "We plan, analyze and blueprint your business processes using BPMN and documentation ensuring every existing and new automation seamlessly aligns with your goals and amplifies efficiency."
+    step: "1",
+    title: "Week 1: Discovery and workflow map",
+    description: "We map the workflow end to end with your team, agree what the pilot must do and how we will measure it in hours saved and turnaround time."
   },
   {
-    step: 2,
-    title: "Prepare",
-    description: "Before implementation, we refine and align your business processes with future state BA planning, ensuring each automated workflow is perfectly tailored to hit your objectives."
+    step: "2-3",
+    title: "Weeks 2-3: Build with real data",
+    description: "We build on your real documents and cases, not demo data, with weekly check-ins so your team sees and shapes the system as it takes form."
   },
   {
-    step: 3,
-    title: "Implement",
-    description: "New implemented automations start delivering results immediately. Say goodbye to any manual tasks and hello to streamlined efficiency."
+    step: "4",
+    title: "Week 4: Launch, monitoring, handoff",
+    description: "The pilot goes live with monitoring and audit trails switched on, your team is trained, and you get the documentation and the keys."
   }
 ];
 
