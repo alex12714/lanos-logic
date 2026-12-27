@@ -87,10 +87,9 @@ if [ -d "$SITE_DIR/repo/mcp-server" ]; then
     fi
 
     # Served by k3s since 2026-12-10 (OnFire bead onfiremobile-6xh373.8, onfire-apps/lanos-mcp-server): build
-    # the image as before, then app-image-deploy pushes it as :<ts> + :live and restarts the pod. Rollback on
+    # this dir with BuildKit (no Docker on the host), push :<ts> + :live, restart the pod. Rollback on
     # websites: app-image-deploy --rollback lanos-mcp-server <tag>  (--tags lists them).
-    docker build -t lanos-mcp-server:latest . >> $LOG 2>&1 \
-        && /usr/local/sbin/app-image-deploy lanos-mcp-server /data/websites lanos-mcp >> $LOG 2>&1 \
+    /usr/local/sbin/app-image-deploy --build lanos-mcp-server $SITE_DIR/repo/mcp-server >> $LOG 2>&1 \
         && echo "[$(date)] MCP server image pushed, k3s pod restarted" >> $LOG \
         || echo "[$(date)] MCP server deploy FAILED: the previous image keeps serving" >> $LOG
 fi

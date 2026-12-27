@@ -13,7 +13,7 @@ export const allCaseStudies = [
     image: '/case-study-legal.webp',
     fullContent: [
         { type: 'heading', level: 'h2', content: 'The client' },
-        { type: 'text', content: 'A fast-growing US immigration law firm operates from Los Angeles and Detroit, having doubled its footprint by acquiring an established practice. Overnight, the firm had two offices, two teams, two sets of habits — and one shared problem: the tooling. Case data lived in spreadsheets and a no-code database, exhibits were assembled by hand, and every off-the-shelf option they evaluated (Docketwise, Visalaw.ai, ManifestOS) forced them to bend their practice around someone else\'s workflow.' },
+        { type: 'text', content: 'A fast-growing US immigration law firm operates from Los Angeles and Detroit: two offices, two teams, two sets of habits — and one shared problem, the tooling. Case data lived in spreadsheets and a no-code database, exhibits were assembled by hand, and every off-the-shelf option they evaluated (Docketwise, Visalaw.ai, ManifestOS) forced them to bend their practice around someone else\'s workflow.' },
         { type: 'heading', level: 'h2', content: 'The challenge' },
         { type: 'text', content: 'Immigration law is document warfare. A single EB-5 petition can involve hundreds of source documents — bank statements, payslips, corporate records, affidavits — that must be classified, described, ordered into exhibit lists, and woven into a source-of-funds narrative that holds up to USCIS scrutiny. An H-1B premium processing case lives or dies by a 15-business-day federal clock. The firm needed:' },
         { type: 'list_item', content: 'One platform for both offices, with strict data isolation and role-based access' },
