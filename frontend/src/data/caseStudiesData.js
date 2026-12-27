@@ -9,11 +9,11 @@ export const allCaseStudies = [
     vertical: 'Legal',
     type: 'Code',
     description:
-      'A US immigration law firm — founded in Washington and expanded through the acquisition of a Detroit practice — now runs both offices on a custom AI-native case management platform built by Lanos Logic: a serious contender to ManifestOS, Visalaw.ai, and Docketwise, covering 13 visa tracks with AI document intelligence, drafting, smart intake forms, and USCIS PDF autofill.',
+      'A US immigration law firm — operating from Los Angeles and Detroit — now runs both offices on a custom AI-native case management platform built by Lanos Logic: a serious contender to ManifestOS, Visalaw.ai, and Docketwise, covering 13 visa tracks with AI document intelligence, drafting, smart intake forms, and USCIS PDF autofill.',
     image: '/case-study-legal.webp',
     fullContent: [
         { type: 'heading', level: 'h2', content: 'The client' },
-        { type: 'text', content: 'A fast-growing US immigration law firm, founded in Washington, doubled its footprint by acquiring an established immigration practice in Detroit. Overnight, the firm had two offices, two teams, two sets of habits — and one shared problem: the tooling. Case data lived in spreadsheets and a no-code database, exhibits were assembled by hand, and every off-the-shelf option they evaluated (Docketwise, Visalaw.ai, ManifestOS) forced them to bend their practice around someone else\'s workflow.' },
+        { type: 'text', content: 'A fast-growing US immigration law firm operates from Los Angeles and Detroit, having doubled its footprint by acquiring an established practice. Overnight, the firm had two offices, two teams, two sets of habits — and one shared problem: the tooling. Case data lived in spreadsheets and a no-code database, exhibits were assembled by hand, and every off-the-shelf option they evaluated (Docketwise, Visalaw.ai, ManifestOS) forced them to bend their practice around someone else\'s workflow.' },
         { type: 'heading', level: 'h2', content: 'The challenge' },
         { type: 'text', content: 'Immigration law is document warfare. A single EB-5 petition can involve hundreds of source documents — bank statements, payslips, corporate records, affidavits — that must be classified, described, ordered into exhibit lists, and woven into a source-of-funds narrative that holds up to USCIS scrutiny. An H-1B premium processing case lives or dies by a 15-business-day federal clock. The firm needed:' },
         { type: 'list_item', content: 'One platform for both offices, with strict data isolation and role-based access' },
@@ -40,7 +40,7 @@ export const allCaseStudies = [
         { type: 'list_item', content: '10+ background workers handle document ingestion, drafting, PDF filling, deadline scanning, and notifications' },
         { type: 'list_item', content: 'Postgres row-level security isolates every firm and office at the database layer; full audit log across both offices; SMS notifications via Twilio' },
         { type: 'heading', level: 'h2', content: 'The migration' },
-        { type: 'text', content: 'The firm\'s previous stack ran on a no-code database with automation glue — fine at one office, breaking at two. We ran the new platform in parallel on staging, migrated case data into Postgres with backward-compatible record IDs, and kept every client-facing upload link functional. The Washington and Detroit teams switched over without a single lost case file.' },
+        { type: 'text', content: 'The firm\'s previous stack ran on a no-code database with automation glue — fine at one office, breaking at two. We ran the new platform in parallel on staging, migrated case data into Postgres with backward-compatible record IDs, and kept every client-facing upload link functional. The Los Angeles and Detroit teams switched over without a single lost case file.' },
         { type: 'heading', level: 'h2', content: 'The result' },
         { type: 'text', content: 'The firm now operates both offices on software that competes head-to-head with ManifestOS, Visalaw.ai, and Docketwise — except it is theirs. No per-seat licensing, no waiting on a vendor roadmap, and AI woven through the entire case lifecycle rather than bolted on. Attorneys draft from live case context, paralegals stopped assembling exhibits by hand, and clients answer one smart questionnaire instead of twelve PDF attachments.' },
       ],
